@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-11-29T11:20:44.158773",
+    "last_updated": "2026-11-30T12:43:59.477243",
     "total_repos": 86,
     "renamed_repos": 0
   },
@@ -17,9 +17,9 @@
     "janeczku/calibre-web": {
       "name": "calibre-web",
       "codeberg_name": "calibre-web",
-      "last_pushed": "2026-11-29T10:27:58Z",
-      "last_updated": "2026-11-29T10:53:47Z",
-      "last_synced": "2026-11-29T11:20:23.446015",
+      "last_pushed": "2026-11-29T14:21:49Z",
+      "last_updated": "2026-11-30T12:28:15Z",
+      "last_synced": "2026-11-30T12:43:16.397707",
       "operation": "cloned",
       "renamed": false
     },
@@ -62,18 +62,18 @@
     "schollz/croc": {
       "name": "croc",
       "codeberg_name": "schollz-croc",
-      "last_pushed": "2026-11-29T05:10:40Z",
-      "last_updated": "2026-11-29T10:37:52Z",
-      "last_synced": "2026-11-29T11:19:40.120455",
+      "last_pushed": "2026-11-30T08:32:38Z",
+      "last_updated": "2026-11-30T12:29:54Z",
+      "last_synced": "2026-11-30T12:42:44.470626",
       "operation": "cloned",
       "renamed": true
     },
     "fffaraz/awesome-cpp": {
       "name": "awesome-cpp",
       "codeberg_name": "fffaraz-awesome-cpp",
-      "last_pushed": "2026-11-20T04:55:36Z",
-      "last_updated": "2026-11-20T10:16:42Z",
-      "last_synced": "2026-11-20T10:52:06.926531",
+      "last_pushed": "2026-11-30T06:36:17Z",
+      "last_updated": "2026-11-30T12:27:36Z",
+      "last_synced": "2026-11-30T12:43:58.475759",
       "operation": "cloned",
       "renamed": true
     },
@@ -89,9 +89,9 @@
     "ellisonleao/magictools": {
       "name": "magictools",
       "codeberg_name": "magictools",
-      "last_pushed": "2026-11-28T02:45:02Z",
-      "last_updated": "2026-11-28T10:04:58Z",
-      "last_synced": "2026-11-28T11:12:12.073462",
+      "last_pushed": "2026-11-30T03:09:10Z",
+      "last_updated": "2026-11-30T12:27:36Z",
+      "last_synced": "2026-11-30T12:43:53.157743",
       "operation": "cloned",
       "renamed": false
     },
@@ -125,9 +125,9 @@
     "Vonng/ddia": {
       "name": "ddia",
       "codeberg_name": "ddia",
-      "last_pushed": "2026-11-29T00:30:15Z",
-      "last_updated": "2026-11-29T06:15:13Z",
-      "last_synced": "2026-11-29T11:20:35.477856",
+      "last_pushed": "2026-11-30T00:30:47Z",
+      "last_updated": "2026-11-30T12:28:14Z",
+      "last_synced": "2026-11-30T12:43:39.321905",
       "operation": "cloned",
       "renamed": false
     },
@@ -152,9 +152,9 @@
     "digitalgust/miniJVM": {
       "name": "miniJVM",
       "codeberg_name": "miniJVM",
-      "last_pushed": "2026-11-28T15:18:18Z",
+      "last_pushed": "2026-11-30T10:04:48Z",
       "last_updated": "2026-11-25T04:13:42Z",
-      "last_synced": "2026-11-29T11:20:43.157169",
+      "last_synced": "2026-11-30T12:43:48.273968",
       "operation": "cloned",
       "renamed": false
     },
@@ -347,9 +347,9 @@
     "EmbraceAGI/awesome-chatgpt-zh": {
       "name": "awesome-chatgpt-zh",
       "codeberg_name": "awesome-chatgpt-zh",
-      "last_pushed": "2026-11-29T01:22:32Z",
-      "last_updated": "2026-11-29T09:15:38Z",
-      "last_synced": "2026-11-29T11:20:28.854893",
+      "last_pushed": "2026-11-30T01:24:04Z",
+      "last_updated": "2026-11-30T09:35:32Z",
+      "last_synced": "2026-11-30T12:43:22.383377",
       "operation": "cloned",
       "renamed": false
     },
@@ -374,11 +374,11 @@
     "practical-tutorials/project-based-learning": {
       "name": "project-based-learning",
       "codeberg_name": "practical-tutorials-project-based-learning",
-      "last_updated": "2026-11-23T11:24:33Z",
-      "last_synced": "2026-11-23T11:37:47.320652",
+      "last_updated": "2026-11-30T12:32:38Z",
+      "last_synced": "2026-11-30T12:43:29.926158",
       "operation": "cloned",
       "renamed": true,
-      "last_pushed": "2026-11-23T06:41:02Z"
+      "last_pushed": "2026-11-30T06:42:34Z"
     },
     "overnote/over-server": {
       "name": "over-server",
@@ -643,9 +643,9 @@
     "memstechtips/Winhance": {
       "name": "Winhance",
       "codeberg_name": "Winhance",
-      "last_pushed": "2026-11-29T06:15:41Z",
-      "last_updated": "2026-11-29T10:53:30Z",
-      "last_synced": "2026-11-29T11:19:32.463903",
+      "last_pushed": "2026-11-30T12:15:09Z",
+      "last_updated": "2026-11-30T12:09:47Z",
+      "last_synced": "2026-11-30T12:42:30.528926",
       "operation": "cloned",
       "renamed": false
     },
