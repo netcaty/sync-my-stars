@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-03T01:24:10.898384",
+    "last_updated": "2026-12-04T03:51:40.614846",
     "total_repos": 86,
     "renamed_repos": 0
   },
@@ -62,9 +62,9 @@
     "schollz/croc": {
       "name": "croc",
       "codeberg_name": "schollz-croc",
-      "last_pushed": "2026-12-03T01:07:02Z",
-      "last_updated": "2026-12-03T00:57:30Z",
-      "last_synced": "2026-12-03T01:22:55.511711",
+      "last_pushed": "2026-12-03T13:52:29Z",
+      "last_updated": "2026-12-04T01:18:39Z",
+      "last_synced": "2026-12-04T03:50:17.506496",
       "operation": "cloned",
       "renamed": true
     },
@@ -80,18 +80,18 @@
     "ethen8181/machine-learning": {
       "name": "machine-learning",
       "codeberg_name": "machine-learning",
-      "last_updated": "2026-11-11T20:03:55Z",
-      "last_synced": "2026-11-12T10:53:52.226703",
+      "last_pushed": "2026-12-03T06:27:05Z",
+      "last_updated": "2026-11-19T19:39:28Z",
+      "last_synced": "2026-12-04T03:50:36.920663",
       "operation": "cloned",
-      "renamed": false,
-      "last_pushed": "2026-10-05T18:58:15Z"
+      "renamed": false
     },
     "ellisonleao/magictools": {
       "name": "magictools",
       "codeberg_name": "magictools",
-      "last_pushed": "2026-12-02T14:12:57Z",
-      "last_updated": "2026-12-02T19:29:40Z",
-      "last_synced": "2026-12-03T01:24:09.896833",
+      "last_pushed": "2026-12-03T16:32:59Z",
+      "last_updated": "2026-12-04T01:08:05Z",
+      "last_synced": "2026-12-04T03:51:39.613416",
       "operation": "cloned",
       "renamed": false
     },
@@ -125,9 +125,9 @@
     "Vonng/ddia": {
       "name": "ddia",
       "codeberg_name": "ddia",
-      "last_pushed": "2026-12-03T00:37:43Z",
-      "last_updated": "2026-12-03T00:52:51Z",
-      "last_synced": "2026-12-03T01:24:04.772193",
+      "last_pushed": "2026-12-04T00:40:21Z",
+      "last_updated": "2026-12-04T02:51:25Z",
+      "last_synced": "2026-12-04T03:51:20.867986",
       "operation": "cloned",
       "renamed": false
     },
@@ -152,9 +152,9 @@
     "digitalgust/miniJVM": {
       "name": "miniJVM",
       "codeberg_name": "miniJVM",
-      "last_pushed": "2026-12-01T15:37:16Z",
+      "last_pushed": "2026-12-03T14:15:11Z",
       "last_updated": "2026-11-25T04:13:42Z",
-      "last_synced": "2026-12-01T20:15:11.932364",
+      "last_synced": "2026-12-04T03:51:33.087730",
       "operation": "cloned",
       "renamed": false
     },
@@ -347,9 +347,9 @@
     "EmbraceAGI/awesome-chatgpt-zh": {
       "name": "awesome-chatgpt-zh",
       "codeberg_name": "awesome-chatgpt-zh",
-      "last_pushed": "2026-12-02T01:36:44Z",
-      "last_updated": "2026-12-02T14:30:51Z",
-      "last_synced": "2026-12-03T01:23:56.658462",
+      "last_pushed": "2026-12-04T01:40:09Z",
+      "last_updated": "2026-12-03T23:14:10Z",
+      "last_synced": "2026-12-04T03:51:11.581265",
       "operation": "cloned",
       "renamed": false
     },
@@ -643,9 +643,9 @@
     "memstechtips/Winhance": {
       "name": "Winhance",
       "codeberg_name": "Winhance",
-      "last_pushed": "2026-12-02T10:15:21Z",
-      "last_updated": "2026-12-03T00:47:02Z",
-      "last_synced": "2026-12-03T01:22:45.712097",
+      "last_pushed": "2026-12-03T02:15:21Z",
+      "last_updated": "2026-12-04T03:33:59Z",
+      "last_synced": "2026-12-04T03:50:10.076676",
       "operation": "cloned",
       "renamed": false
     },
@@ -661,9 +661,9 @@
     "go-gost/gost": {
       "name": "gost",
       "codeberg_name": "gost",
-      "last_pushed": "2026-11-28T15:02:46Z",
-      "last_updated": "2026-11-29T06:16:38Z",
-      "last_synced": "2026-11-29T11:19:22.973015",
+      "last_pushed": "2026-12-03T15:04:25Z",
+      "last_updated": "2026-12-04T01:46:24Z",
+      "last_synced": "2026-12-04T03:49:55.749544",
       "operation": "cloned",
       "renamed": false
     },
