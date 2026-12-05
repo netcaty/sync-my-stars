@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-04T03:51:40.614846",
+    "last_updated": "2026-12-05T11:26:46.539477",
     "total_repos": 86,
     "renamed_repos": 0
   },
@@ -8,18 +8,18 @@
     "NanmiCoder/MediaCrawler": {
       "name": "MediaCrawler",
       "codeberg_name": "NanmiCoder-MediaCrawler",
-      "last_pushed": "2026-11-26T06:26:30Z",
-      "last_updated": "2026-11-26T10:52:36Z",
-      "last_synced": "2026-11-26T11:47:25.921449",
+      "last_pushed": "2026-12-05T03:44:57Z",
+      "last_updated": "2026-12-05T10:59:58Z",
+      "last_synced": "2026-12-05T11:25:48.745701",
       "operation": "cloned",
       "renamed": true
     },
     "janeczku/calibre-web": {
       "name": "calibre-web",
       "codeberg_name": "calibre-web",
-      "last_pushed": "2026-11-29T14:21:49Z",
-      "last_updated": "2026-11-30T12:28:15Z",
-      "last_synced": "2026-11-30T12:43:16.397707",
+      "last_pushed": "2026-12-05T10:39:17Z",
+      "last_updated": "2026-12-05T09:37:28Z",
+      "last_synced": "2026-12-05T11:26:19.191806",
       "operation": "cloned",
       "renamed": false
     },
@@ -62,18 +62,18 @@
     "schollz/croc": {
       "name": "croc",
       "codeberg_name": "schollz-croc",
-      "last_pushed": "2026-12-03T13:52:29Z",
-      "last_updated": "2026-12-04T01:18:39Z",
-      "last_synced": "2026-12-04T03:50:17.506496",
+      "last_pushed": "2026-12-04T23:37:47Z",
+      "last_updated": "2026-12-05T10:12:37Z",
+      "last_synced": "2026-12-05T11:25:31.429702",
       "operation": "cloned",
       "renamed": true
     },
     "fffaraz/awesome-cpp": {
       "name": "awesome-cpp",
       "codeberg_name": "fffaraz-awesome-cpp",
-      "last_pushed": "2026-11-30T06:36:17Z",
-      "last_updated": "2026-11-30T12:27:36Z",
-      "last_synced": "2026-11-30T12:43:58.475759",
+      "last_pushed": "2026-12-04T07:03:53Z",
+      "last_updated": "2026-12-05T09:51:34Z",
+      "last_synced": "2026-12-05T11:26:45.538157",
       "operation": "cloned",
       "renamed": true
     },
@@ -89,18 +89,18 @@
     "ellisonleao/magictools": {
       "name": "magictools",
       "codeberg_name": "magictools",
-      "last_pushed": "2026-12-03T16:32:59Z",
-      "last_updated": "2026-12-04T01:08:05Z",
-      "last_synced": "2026-12-04T03:51:39.613416",
+      "last_pushed": "2026-12-04T12:34:45Z",
+      "last_updated": "2026-12-05T07:02:48Z",
+      "last_synced": "2026-12-05T11:26:41.333523",
       "operation": "cloned",
       "renamed": false
     },
     "psviderski/uncloud": {
       "name": "uncloud",
       "codeberg_name": "uncloud",
-      "last_pushed": "2026-12-01T05:19:38Z",
-      "last_updated": "2026-12-01T08:30:43Z",
-      "last_synced": "2026-12-01T20:14:11.329336",
+      "last_pushed": "2026-12-05T09:42:50Z",
+      "last_updated": "2026-12-04T19:27:36Z",
+      "last_synced": "2026-12-05T11:25:42.749844",
       "operation": "cloned",
       "renamed": false
     },
@@ -125,9 +125,9 @@
     "Vonng/ddia": {
       "name": "ddia",
       "codeberg_name": "ddia",
-      "last_pushed": "2026-12-04T00:40:21Z",
-      "last_updated": "2026-12-04T02:51:25Z",
-      "last_synced": "2026-12-04T03:51:20.867986",
+      "last_pushed": "2026-12-05T00:27:41Z",
+      "last_updated": "2026-12-05T09:47:51Z",
+      "last_synced": "2026-12-05T11:26:30.445344",
       "operation": "cloned",
       "renamed": false
     },
@@ -152,9 +152,9 @@
     "digitalgust/miniJVM": {
       "name": "miniJVM",
       "codeberg_name": "miniJVM",
-      "last_pushed": "2026-12-03T14:15:11Z",
+      "last_pushed": "2026-12-04T16:18:12Z",
       "last_updated": "2026-11-25T04:13:42Z",
-      "last_synced": "2026-12-04T03:51:33.087730",
+      "last_synced": "2026-12-05T11:26:37.584741",
       "operation": "cloned",
       "renamed": false
     },
@@ -269,9 +269,9 @@
     "jpillora/chisel": {
       "name": "chisel",
       "codeberg_name": "jpillora-chisel",
-      "last_pushed": "2026-12-02T07:12:13Z",
-      "last_updated": "2026-12-02T22:07:54Z",
-      "last_synced": "2026-12-03T01:23:00.561117",
+      "last_pushed": "2026-12-05T05:24:14Z",
+      "last_updated": "2026-12-05T03:17:22Z",
+      "last_synced": "2026-12-05T11:25:35.408977",
       "operation": "cloned",
       "renamed": true
     },
@@ -347,9 +347,9 @@
     "EmbraceAGI/awesome-chatgpt-zh": {
       "name": "awesome-chatgpt-zh",
       "codeberg_name": "awesome-chatgpt-zh",
-      "last_pushed": "2026-12-04T01:40:09Z",
-      "last_updated": "2026-12-03T23:14:10Z",
-      "last_synced": "2026-12-04T03:51:11.581265",
+      "last_pushed": "2026-12-05T01:22:41Z",
+      "last_updated": "2026-12-05T08:09:02Z",
+      "last_synced": "2026-12-05T11:26:24.032588",
       "operation": "cloned",
       "renamed": false
     },
@@ -643,9 +643,9 @@
     "memstechtips/Winhance": {
       "name": "Winhance",
       "codeberg_name": "Winhance",
-      "last_pushed": "2026-12-03T02:15:21Z",
-      "last_updated": "2026-12-04T03:33:59Z",
-      "last_synced": "2026-12-04T03:50:10.076676",
+      "last_pushed": "2026-12-05T02:15:57Z",
+      "last_updated": "2026-12-05T11:16:51Z",
+      "last_synced": "2026-12-05T11:25:24.443462",
       "operation": "cloned",
       "renamed": false
     },
@@ -689,10 +689,10 @@
       "name": "miniature",
       "codeberg_name": "winpax-miniature",
       "last_updated": "2026-12-02T13:01:42Z",
-      "last_synced": "2026-12-03T01:22:34.694565",
+      "last_synced": "2026-12-05T11:25:15.011905",
       "operation": "cloned",
       "renamed": true,
-      "last_pushed": "2026-11-30T22:33:52Z"
+      "last_pushed": "2026-12-05T00:38:30Z"
     },
     "microsoft/RustTraining": {
       "name": "RustTraining",
@@ -715,9 +715,9 @@
     "vanloctech/youwee": {
       "name": "youwee",
       "codeberg_name": "youwee",
-      "last_pushed": "2026-11-13T13:01:02Z",
-      "last_updated": "2026-11-13T14:08:59Z",
-      "last_synced": "2026-11-14T00:04:11.407579",
+      "last_pushed": "2026-12-05T10:50:21Z",
+      "last_updated": "2026-12-05T10:57:50Z",
+      "last_synced": "2026-12-05T11:25:11.126804",
       "operation": "cloned",
       "renamed": false
     },
