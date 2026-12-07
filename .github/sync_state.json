@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-06T11:14:57.226075",
+    "last_updated": "2026-12-07T12:29:12.739796",
     "total_repos": 86,
     "renamed_repos": 0
   },
@@ -8,27 +8,27 @@
     "NanmiCoder/MediaCrawler": {
       "name": "MediaCrawler",
       "codeberg_name": "NanmiCoder-MediaCrawler",
-      "last_pushed": "2026-12-05T03:44:57Z",
-      "last_updated": "2026-12-05T10:59:58Z",
-      "last_synced": "2026-12-05T11:25:48.745701",
+      "last_pushed": "2026-12-07T07:42:15Z",
+      "last_updated": "2026-12-07T11:50:14Z",
+      "last_synced": "2026-12-07T12:27:56.083960",
       "operation": "cloned",
       "renamed": true
     },
     "janeczku/calibre-web": {
       "name": "calibre-web",
       "codeberg_name": "calibre-web",
-      "last_pushed": "2026-12-06T09:45:28Z",
-      "last_updated": "2026-12-06T10:52:39Z",
-      "last_synced": "2026-12-06T11:14:34.269241",
+      "last_pushed": "2026-12-06T14:26:46Z",
+      "last_updated": "2026-12-07T11:38:18Z",
+      "last_synced": "2026-12-07T12:28:35.945463",
       "operation": "cloned",
       "renamed": false
     },
     "garethgeorge/backrest": {
       "name": "backrest",
       "codeberg_name": "garethgeorge-backrest",
-      "last_pushed": "2026-11-20T05:43:10Z",
-      "last_updated": "2026-11-20T10:14:07Z",
-      "last_synced": "2026-11-20T10:50:32.825493",
+      "last_pushed": "2026-12-07T06:13:25Z",
+      "last_updated": "2026-12-07T09:19:53Z",
+      "last_synced": "2026-12-07T12:27:49.753369",
       "operation": "cloned",
       "renamed": true
     },
@@ -62,18 +62,18 @@
     "schollz/croc": {
       "name": "croc",
       "codeberg_name": "schollz-croc",
-      "last_pushed": "2026-12-06T08:56:01Z",
-      "last_updated": "2026-12-06T10:55:50Z",
-      "last_synced": "2026-12-06T11:13:43.825550",
+      "last_pushed": "2026-12-07T11:28:53Z",
+      "last_updated": "2026-12-07T11:00:41Z",
+      "last_synced": "2026-12-07T12:27:31.778599",
       "operation": "cloned",
       "renamed": true
     },
     "fffaraz/awesome-cpp": {
       "name": "awesome-cpp",
       "codeberg_name": "fffaraz-awesome-cpp",
-      "last_pushed": "2026-12-06T02:07:24Z",
-      "last_updated": "2026-12-06T10:56:32Z",
-      "last_synced": "2026-12-06T11:14:56.224700",
+      "last_pushed": "2026-12-07T06:12:08Z",
+      "last_updated": "2026-12-07T11:52:49Z",
+      "last_synced": "2026-12-07T12:29:11.738400",
       "operation": "cloned",
       "renamed": true
     },
@@ -89,9 +89,9 @@
     "ellisonleao/magictools": {
       "name": "magictools",
       "codeberg_name": "magictools",
-      "last_pushed": "2026-12-04T12:34:45Z",
-      "last_updated": "2026-12-05T07:02:48Z",
-      "last_synced": "2026-12-05T11:26:41.333523",
+      "last_pushed": "2026-12-06T13:28:29Z",
+      "last_updated": "2026-12-07T10:24:51Z",
+      "last_synced": "2026-12-07T12:29:07.193210",
       "operation": "cloned",
       "renamed": false
     },
@@ -116,18 +116,18 @@
     "sdkman/sdkman-cli": {
       "name": "sdkman-cli",
       "codeberg_name": "sdkman-cli",
-      "last_pushed": "2026-12-06T10:42:37Z",
+      "last_pushed": "2026-12-06T22:04:03Z",
       "last_updated": "2026-12-02T06:37:29Z",
-      "last_synced": "2026-12-06T11:13:51.421451",
+      "last_synced": "2026-12-07T12:27:39.037546",
       "operation": "cloned",
       "renamed": false
     },
     "Vonng/ddia": {
       "name": "ddia",
       "codeberg_name": "ddia",
-      "last_pushed": "2026-12-06T09:38:33Z",
-      "last_updated": "2026-12-06T09:48:04Z",
-      "last_synced": "2026-12-06T11:14:50.758658",
+      "last_pushed": "2026-12-07T00:29:26Z",
+      "last_updated": "2026-12-07T11:02:32Z",
+      "last_synced": "2026-12-07T12:28:53.579368",
       "operation": "cloned",
       "renamed": false
     },
@@ -152,9 +152,9 @@
     "digitalgust/miniJVM": {
       "name": "miniJVM",
       "codeberg_name": "miniJVM",
-      "last_pushed": "2026-12-04T16:18:12Z",
+      "last_pushed": "2026-12-07T02:36:08Z",
       "last_updated": "2026-11-25T04:13:42Z",
-      "last_synced": "2026-12-05T11:26:37.584741",
+      "last_synced": "2026-12-07T12:29:01.287055",
       "operation": "cloned",
       "renamed": false
     },
@@ -188,9 +188,9 @@
     "hound-search/hound": {
       "name": "hound",
       "codeberg_name": "hound-search-hound",
-      "last_pushed": "2026-11-21T01:55:55Z",
-      "last_updated": "2026-11-20T10:47:15Z",
-      "last_synced": "2026-11-21T10:33:07.713097",
+      "last_pushed": "2026-12-07T12:02:55Z",
+      "last_updated": "2026-12-06T20:47:37Z",
+      "last_synced": "2026-12-07T12:28:01.279567",
       "operation": "cloned",
       "renamed": true
     },
@@ -347,9 +347,9 @@
     "EmbraceAGI/awesome-chatgpt-zh": {
       "name": "awesome-chatgpt-zh",
       "codeberg_name": "awesome-chatgpt-zh",
-      "last_pushed": "2026-12-06T01:22:03Z",
-      "last_updated": "2026-12-06T10:40:52Z",
-      "last_synced": "2026-12-06T11:14:40.330645",
+      "last_pushed": "2026-12-07T01:23:49Z",
+      "last_updated": "2026-12-07T08:36:57Z",
+      "last_synced": "2026-12-07T12:28:41.292034",
       "operation": "cloned",
       "renamed": false
     },
@@ -374,11 +374,11 @@
     "practical-tutorials/project-based-learning": {
       "name": "project-based-learning",
       "codeberg_name": "practical-tutorials-project-based-learning",
-      "last_updated": "2026-11-30T12:32:38Z",
-      "last_synced": "2026-11-30T12:43:29.926158",
+      "last_updated": "2026-12-07T12:14:00Z",
+      "last_synced": "2026-12-07T12:28:46.302228",
       "operation": "cloned",
       "renamed": true,
-      "last_pushed": "2026-11-30T06:42:34Z"
+      "last_pushed": "2026-12-07T06:42:19Z"
     },
     "overnote/over-server": {
       "name": "over-server",
@@ -652,9 +652,9 @@
     "ChrisTitusTech/winutil": {
       "name": "winutil",
       "codeberg_name": "ChrisTitusTech-winutil",
-      "last_pushed": "2026-12-01T15:35:44Z",
-      "last_updated": "2026-12-01T18:59:07Z",
-      "last_synced": "2026-12-01T20:13:42.162670",
+      "last_pushed": "2026-12-07T08:42:33Z",
+      "last_updated": "2026-12-07T11:47:19Z",
+      "last_synced": "2026-12-07T12:27:23.376691",
       "operation": "cloned",
       "renamed": true
     },
@@ -715,9 +715,9 @@
     "vanloctech/youwee": {
       "name": "youwee",
       "codeberg_name": "youwee",
-      "last_pushed": "2026-12-05T10:50:21Z",
-      "last_updated": "2026-12-05T10:57:50Z",
-      "last_synced": "2026-12-05T11:25:11.126804",
+      "last_pushed": "2026-12-07T10:35:41Z",
+      "last_updated": "2026-12-07T03:33:02Z",
+      "last_synced": "2026-12-07T12:27:17.286165",
       "operation": "cloned",
       "renamed": false
     },
