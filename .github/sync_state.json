@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-09T15:51:25.365816",
+    "last_updated": "2026-12-10T17:35:00.181656",
     "total_repos": 86,
     "renamed_repos": 0
   },
@@ -26,9 +26,9 @@
     "garethgeorge/backrest": {
       "name": "backrest",
       "codeberg_name": "garethgeorge-backrest",
-      "last_pushed": "2026-12-09T09:39:36Z",
-      "last_updated": "2026-12-09T13:58:22Z",
-      "last_synced": "2026-12-09T15:50:13.282663",
+      "last_pushed": "2026-12-10T07:45:18Z",
+      "last_updated": "2026-12-10T16:01:53Z",
+      "last_synced": "2026-12-10T17:34:21.717519",
       "operation": "cloned",
       "renamed": true
     },
@@ -62,9 +62,9 @@
     "schollz/croc": {
       "name": "croc",
       "codeberg_name": "schollz-croc",
-      "last_pushed": "2026-12-08T17:28:15Z",
-      "last_updated": "2026-12-09T15:36:16Z",
-      "last_synced": "2026-12-09T15:50:01.911409",
+      "last_pushed": "2026-12-10T08:32:00Z",
+      "last_updated": "2026-12-10T15:57:58Z",
+      "last_synced": "2026-12-10T17:34:16.165590",
       "operation": "cloned",
       "renamed": true
     },
@@ -125,9 +125,9 @@
     "Vonng/ddia": {
       "name": "ddia",
       "codeberg_name": "ddia",
-      "last_pushed": "2026-12-09T00:27:13Z",
-      "last_updated": "2026-12-09T15:11:34Z",
-      "last_synced": "2026-12-09T15:51:13.673701",
+      "last_pushed": "2026-12-10T00:31:02Z",
+      "last_updated": "2026-12-10T12:28:17Z",
+      "last_synced": "2026-12-10T17:34:59.181065",
       "operation": "cloned",
       "renamed": false
     },
@@ -188,9 +188,9 @@
     "hound-search/hound": {
       "name": "hound",
       "codeberg_name": "hound-search-hound",
-      "last_pushed": "2026-12-09T13:41:52Z",
-      "last_updated": "2026-12-09T02:09:00Z",
-      "last_synced": "2026-12-09T15:50:20.926429",
+      "last_pushed": "2026-12-10T14:52:16Z",
+      "last_updated": "2026-12-10T12:27:55Z",
+      "last_synced": "2026-12-10T17:34:27.050661",
       "operation": "cloned",
       "renamed": true
     },
@@ -347,9 +347,9 @@
     "EmbraceAGI/awesome-chatgpt-zh": {
       "name": "awesome-chatgpt-zh",
       "codeberg_name": "awesome-chatgpt-zh",
-      "last_pushed": "2026-12-09T01:21:49Z",
-      "last_updated": "2026-12-09T14:53:33Z",
-      "last_synced": "2026-12-09T15:51:05.205491",
+      "last_pushed": "2026-12-10T01:31:13Z",
+      "last_updated": "2026-12-10T16:33:28Z",
+      "last_synced": "2026-12-10T17:34:51.939609",
       "operation": "cloned",
       "renamed": false
     },
@@ -652,9 +652,9 @@
     "ChrisTitusTech/winutil": {
       "name": "winutil",
       "codeberg_name": "ChrisTitusTech-winutil",
-      "last_pushed": "2026-12-07T08:42:33Z",
-      "last_updated": "2026-12-07T11:47:19Z",
-      "last_synced": "2026-12-07T12:27:23.376691",
+      "last_pushed": "2026-12-10T16:06:12Z",
+      "last_updated": "2026-12-10T17:22:44Z",
+      "last_synced": "2026-12-10T17:34:07.215864",
       "operation": "cloned",
       "renamed": true
     },
