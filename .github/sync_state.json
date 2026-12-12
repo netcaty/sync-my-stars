@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-11T19:01:06.127162",
+    "last_updated": "2026-12-12T17:38:46.064257",
     "total_repos": 86,
     "renamed_repos": 0
   },
@@ -17,9 +17,9 @@
     "janeczku/calibre-web": {
       "name": "calibre-web",
       "codeberg_name": "calibre-web",
-      "last_pushed": "2026-12-11T17:13:58Z",
-      "last_updated": "2026-12-11T09:05:59Z",
-      "last_synced": "2026-12-11T18:59:44.602791",
+      "last_pushed": "2026-12-12T17:27:52Z",
+      "last_updated": "2026-12-12T15:19:45Z",
+      "last_synced": "2026-12-12T17:38:24.272053",
       "operation": "cloned",
       "renamed": false
     },
@@ -62,9 +62,9 @@
     "schollz/croc": {
       "name": "croc",
       "codeberg_name": "schollz-croc",
-      "last_pushed": "2026-12-10T23:31:29Z",
-      "last_updated": "2026-12-11T18:27:03Z",
-      "last_synced": "2026-12-11T18:58:35.373612",
+      "last_pushed": "2026-12-12T15:40:56Z",
+      "last_updated": "2026-12-12T15:08:44Z",
+      "last_synced": "2026-12-12T17:37:30.175983",
       "operation": "cloned",
       "renamed": true
     },
@@ -89,9 +89,9 @@
     "ellisonleao/magictools": {
       "name": "magictools",
       "codeberg_name": "magictools",
-      "last_pushed": "2026-12-11T18:46:26Z",
-      "last_updated": "2026-12-11T17:07:50Z",
-      "last_synced": "2026-12-11T19:01:05.124982",
+      "last_pushed": "2026-12-11T19:53:48Z",
+      "last_updated": "2026-12-12T15:38:52Z",
+      "last_synced": "2026-12-12T17:38:45.061265",
       "operation": "cloned",
       "renamed": false
     },
@@ -125,9 +125,9 @@
     "Vonng/ddia": {
       "name": "ddia",
       "codeberg_name": "ddia",
-      "last_pushed": "2026-12-11T00:31:22Z",
-      "last_updated": "2026-12-11T18:25:22Z",
-      "last_synced": "2026-12-11T18:59:58.336647",
+      "last_pushed": "2026-12-12T10:51:17Z",
+      "last_updated": "2026-12-12T16:31:06Z",
+      "last_synced": "2026-12-12T17:38:40.102043",
       "operation": "cloned",
       "renamed": false
     },
@@ -188,9 +188,9 @@
     "hound-search/hound": {
       "name": "hound",
       "codeberg_name": "hound-search-hound",
-      "last_pushed": "2026-12-11T14:16:35Z",
-      "last_updated": "2026-12-11T11:21:44Z",
-      "last_synced": "2026-12-11T18:58:55.681582",
+      "last_pushed": "2026-12-12T15:13:36Z",
+      "last_updated": "2026-12-12T02:44:58Z",
+      "last_synced": "2026-12-12T17:37:41.272473",
       "operation": "cloned",
       "renamed": true
     },
@@ -251,9 +251,9 @@
     "anderspitman/awesome-tunneling": {
       "name": "awesome-tunneling",
       "codeberg_name": "awesome-tunneling",
-      "last_pushed": "2026-12-01T20:06:14Z",
-      "last_updated": "2026-12-03T00:40:17Z",
-      "last_synced": "2026-12-03T01:23:04.929570",
+      "last_pushed": "2026-12-12T16:51:16Z",
+      "last_updated": "2026-12-12T17:24:58Z",
+      "last_synced": "2026-12-12T17:37:34.586633",
       "operation": "cloned",
       "renamed": false
     },
@@ -347,9 +347,9 @@
     "EmbraceAGI/awesome-chatgpt-zh": {
       "name": "awesome-chatgpt-zh",
       "codeberg_name": "awesome-chatgpt-zh",
-      "last_pushed": "2026-12-11T12:27:25Z",
-      "last_updated": "2026-12-11T16:19:28Z",
-      "last_synced": "2026-12-11T18:59:50.935989",
+      "last_pushed": "2026-12-12T01:29:06Z",
+      "last_updated": "2026-12-12T15:54:33Z",
+      "last_synced": "2026-12-12T17:38:30.511363",
       "operation": "cloned",
       "renamed": false
     },
