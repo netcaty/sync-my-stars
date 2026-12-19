@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-18T09:07:56.088752",
+    "last_updated": "2026-12-19T08:54:41.172143",
     "total_repos": 86,
     "renamed_repos": 0
   },
@@ -44,9 +44,9 @@
     "trzsz/trzsz-ssh": {
       "name": "trzsz-ssh",
       "codeberg_name": "trzsz-ssh",
-      "last_pushed": "2026-12-06T01:26:45Z",
-      "last_updated": "2026-12-05T19:14:11Z",
-      "last_synced": "2026-12-06T11:13:58.030587",
+      "last_pushed": "2026-12-18T16:19:57Z",
+      "last_updated": "2026-12-18T15:11:53Z",
+      "last_synced": "2026-12-19T08:54:05.258629",
       "operation": "cloned",
       "renamed": false
     },
@@ -62,9 +62,9 @@
     "schollz/croc": {
       "name": "croc",
       "codeberg_name": "schollz-croc",
-      "last_pushed": "2026-12-18T08:32:08Z",
-      "last_updated": "2026-12-18T07:18:18Z",
-      "last_synced": "2026-12-18T09:06:34.550197",
+      "last_pushed": "2026-12-18T18:03:33Z",
+      "last_updated": "2026-12-19T04:58:35Z",
+      "last_synced": "2026-12-19T08:53:45.310644",
       "operation": "cloned",
       "renamed": true
     },
@@ -98,9 +98,9 @@
     "psviderski/uncloud": {
       "name": "uncloud",
       "codeberg_name": "uncloud",
-      "last_pushed": "2026-12-18T05:47:53Z",
-      "last_updated": "2026-12-17T17:28:24Z",
-      "last_synced": "2026-12-18T09:06:49.640946",
+      "last_pushed": "2026-12-18T21:11:53Z",
+      "last_updated": "2026-12-18T22:50:42Z",
+      "last_synced": "2026-12-19T08:53:50.720695",
       "operation": "cloned",
       "renamed": false
     },
@@ -125,9 +125,9 @@
     "Vonng/ddia": {
       "name": "ddia",
       "codeberg_name": "ddia",
-      "last_pushed": "2026-12-18T00:24:58Z",
-      "last_updated": "2026-12-18T03:31:29Z",
-      "last_synced": "2026-12-18T09:07:37.931230",
+      "last_pushed": "2026-12-19T00:23:26Z",
+      "last_updated": "2026-12-19T07:44:30Z",
+      "last_synced": "2026-12-19T08:54:33.407884",
       "operation": "cloned",
       "renamed": false
     },
@@ -152,9 +152,9 @@
     "digitalgust/miniJVM": {
       "name": "miniJVM",
       "codeberg_name": "miniJVM",
-      "last_pushed": "2026-12-17T15:19:05Z",
+      "last_pushed": "2026-12-18T13:03:24Z",
       "last_updated": "2026-11-25T04:13:42Z",
-      "last_synced": "2026-12-18T09:07:49.983847",
+      "last_synced": "2026-12-19T08:54:40.170580",
       "operation": "cloned",
       "renamed": false
     },
@@ -188,9 +188,9 @@
     "hound-search/hound": {
       "name": "hound",
       "codeberg_name": "hound-search-hound",
-      "last_pushed": "2026-12-18T02:56:59Z",
+      "last_pushed": "2026-12-19T02:32:35Z",
       "last_updated": "2026-12-18T05:02:40Z",
-      "last_synced": "2026-12-18T09:06:58.166510",
+      "last_synced": "2026-12-19T08:54:00.603031",
       "operation": "cloned",
       "renamed": true
     },
@@ -347,9 +347,9 @@
     "EmbraceAGI/awesome-chatgpt-zh": {
       "name": "awesome-chatgpt-zh",
       "codeberg_name": "awesome-chatgpt-zh",
-      "last_pushed": "2026-12-18T01:23:32Z",
-      "last_updated": "2026-12-18T06:08:45Z",
-      "last_synced": "2026-12-18T09:07:23.263378",
+      "last_pushed": "2026-12-19T01:23:15Z",
+      "last_updated": "2026-12-19T06:15:46Z",
+      "last_synced": "2026-12-19T08:54:26.854830",
       "operation": "cloned",
       "renamed": false
     },
@@ -652,18 +652,18 @@
     "ChrisTitusTech/winutil": {
       "name": "winutil",
       "codeberg_name": "ChrisTitusTech-winutil",
-      "last_pushed": "2026-12-16T18:15:57Z",
-      "last_updated": "2026-12-17T08:37:45Z",
-      "last_synced": "2026-12-17T09:10:00.442848",
+      "last_pushed": "2026-12-18T20:16:15Z",
+      "last_updated": "2026-12-19T08:40:01Z",
+      "last_synced": "2026-12-19T08:53:39.061796",
       "operation": "cloned",
       "renamed": true
     },
     "go-gost/gost": {
       "name": "gost",
       "codeberg_name": "gost",
-      "last_pushed": "2026-12-03T15:04:25Z",
-      "last_updated": "2026-12-04T01:46:24Z",
-      "last_synced": "2026-12-04T03:49:55.749544",
+      "last_pushed": "2026-12-19T05:23:45Z",
+      "last_updated": "2026-12-19T08:27:44Z",
+      "last_synced": "2026-12-19T08:53:20.727749",
       "operation": "cloned",
       "renamed": false
     },
@@ -688,9 +688,9 @@
     "winpax/miniature": {
       "name": "miniature",
       "codeberg_name": "winpax-miniature",
-      "last_pushed": "2026-12-13T04:52:57Z",
+      "last_pushed": "2026-12-18T17:49:33Z",
       "last_updated": "2026-12-02T13:01:42Z",
-      "last_synced": "2026-12-13T16:56:34.347825",
+      "last_synced": "2026-12-19T08:53:16.227385",
       "operation": "cloned",
       "renamed": true
     },
@@ -751,11 +751,11 @@
     "KilledByAPixel/ZzFX": {
       "name": "ZzFX",
       "codeberg_name": "ZzFX",
-      "last_updated": "2026-11-12T16:26:51Z",
-      "last_synced": "2026-11-13T10:34:39.811306",
+      "last_pushed": "2026-12-18T15:33:54Z",
+      "last_updated": "2026-12-19T02:38:42Z",
+      "last_synced": "2026-12-19T08:53:10.860497",
       "operation": "cloned",
-      "renamed": false,
-      "last_pushed": "2026-11-03T03:17:17Z"
+      "renamed": false
     },
     "Developer-Y/math-science-video-lectures": {
       "name": "math-science-video-lectures",
