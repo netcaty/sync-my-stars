@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-21T10:03:28.598087",
+    "last_updated": "2026-12-22T09:50:46.651254",
     "total_repos": 86,
     "renamed_repos": 0
   },
@@ -26,9 +26,9 @@
     "garethgeorge/backrest": {
       "name": "backrest",
       "codeberg_name": "garethgeorge-backrest",
-      "last_pushed": "2026-12-20T20:14:37Z",
-      "last_updated": "2026-12-21T09:30:28Z",
-      "last_synced": "2026-12-21T10:02:08.954047",
+      "last_pushed": "2026-12-21T13:17:32Z",
+      "last_updated": "2026-12-22T09:03:41Z",
+      "last_synced": "2026-12-22T09:49:02.440561",
       "operation": "cloned",
       "renamed": true
     },
@@ -62,27 +62,27 @@
     "schollz/croc": {
       "name": "croc",
       "codeberg_name": "schollz-croc",
-      "last_pushed": "2026-12-21T04:13:53Z",
-      "last_updated": "2026-12-21T09:38:09Z",
-      "last_synced": "2026-12-21T10:01:36.217619",
+      "last_pushed": "2026-12-21T18:32:59Z",
+      "last_updated": "2026-12-22T09:02:40Z",
+      "last_synced": "2026-12-22T09:48:07.320572",
       "operation": "cloned",
       "renamed": true
     },
     "fffaraz/awesome-cpp": {
       "name": "awesome-cpp",
       "codeberg_name": "fffaraz-awesome-cpp",
-      "last_pushed": "2026-12-18T05:50:46Z",
-      "last_updated": "2026-12-18T08:22:14Z",
-      "last_synced": "2026-12-18T09:07:55.087367",
+      "last_pushed": "2026-12-22T03:39:24Z",
+      "last_updated": "2026-12-22T09:15:56Z",
+      "last_synced": "2026-12-22T09:50:45.650668",
       "operation": "cloned",
       "renamed": true
     },
     "ethen8181/machine-learning": {
       "name": "machine-learning",
       "codeberg_name": "machine-learning",
-      "last_pushed": "2026-12-03T06:27:05Z",
-      "last_updated": "2026-11-19T19:39:28Z",
-      "last_synced": "2026-12-04T03:50:36.920663",
+      "last_pushed": "2026-12-21T22:36:17Z",
+      "last_updated": "2026-12-19T06:52:34Z",
+      "last_synced": "2026-12-22T09:48:29.766756",
       "operation": "cloned",
       "renamed": false
     },
@@ -98,9 +98,9 @@
     "psviderski/uncloud": {
       "name": "uncloud",
       "codeberg_name": "uncloud",
-      "last_pushed": "2026-12-21T01:19:24Z",
-      "last_updated": "2026-12-20T18:07:43Z",
-      "last_synced": "2026-12-21T10:01:49.050115",
+      "last_pushed": "2026-12-22T04:47:03Z",
+      "last_updated": "2026-12-22T01:09:10Z",
+      "last_synced": "2026-12-22T09:48:46.821328",
       "operation": "cloned",
       "renamed": false
     },
@@ -125,20 +125,20 @@
     "Vonng/ddia": {
       "name": "ddia",
       "codeberg_name": "ddia",
-      "last_pushed": "2026-12-21T00:29:59Z",
-      "last_updated": "2026-12-21T06:26:02Z",
-      "last_synced": "2026-12-21T10:03:14.294774",
+      "last_pushed": "2026-12-22T00:25:29Z",
+      "last_updated": "2026-12-22T08:55:36Z",
+      "last_synced": "2026-12-22T09:50:33.866604",
       "operation": "cloned",
       "renamed": false
     },
     "TheAlgorithms/Python": {
       "name": "Python",
       "codeberg_name": "TheAlgorithms-Python",
-      "last_updated": "2026-12-08T12:59:01Z",
-      "last_synced": "2026-12-08T13:55:57.084666",
+      "last_pushed": "2026-12-22T04:56:11Z",
+      "last_updated": "2026-12-22T09:06:08Z",
+      "last_synced": "2026-12-22T09:50:26.647832",
       "operation": "cloned",
-      "renamed": true,
-      "last_pushed": "2026-12-08T10:48:34Z"
+      "renamed": true
     },
     "dspinellis/unix-history-repo": {
       "name": "unix-history-repo",
@@ -152,9 +152,9 @@
     "digitalgust/miniJVM": {
       "name": "miniJVM",
       "codeberg_name": "miniJVM",
-      "last_pushed": "2026-12-20T13:34:39Z",
-      "last_updated": "2026-12-21T09:51:57Z",
-      "last_synced": "2026-12-21T10:03:27.596429",
+      "last_pushed": "2026-12-21T14:34:38Z",
+      "last_updated": "2026-12-22T03:03:18Z",
+      "last_synced": "2026-12-22T09:50:41.145773",
       "operation": "cloned",
       "renamed": false
     },
@@ -170,9 +170,9 @@
     "codecrafters-io/build-your-own-x": {
       "name": "build-your-own-x",
       "codeberg_name": "build-your-own-x",
-      "last_pushed": "2026-11-19T05:32:02Z",
-      "last_updated": "2026-11-19T10:51:59Z",
-      "last_synced": "2026-11-19T11:03:12.500551",
+      "last_pushed": "2026-12-22T06:37:35Z",
+      "last_updated": "2026-12-22T09:25:00Z",
+      "last_synced": "2026-12-22T09:50:10.715699",
       "operation": "cloned",
       "renamed": false
     },
@@ -188,9 +188,9 @@
     "hound-search/hound": {
       "name": "hound",
       "codeberg_name": "hound-search-hound",
-      "last_pushed": "2026-12-21T01:16:33Z",
-      "last_updated": "2026-12-20T21:05:05Z",
-      "last_synced": "2026-12-21T10:02:26.359054",
+      "last_pushed": "2026-12-22T02:05:34Z",
+      "last_updated": "2026-12-22T05:57:42Z",
+      "last_synced": "2026-12-22T09:49:31.716745",
       "operation": "cloned",
       "renamed": true
     },
@@ -305,9 +305,9 @@
     "anyant/rssant": {
       "name": "rssant",
       "codeberg_name": "rssant",
-      "last_pushed": "2026-12-21T09:26:37Z",
-      "last_updated": "2026-12-10T07:26:39Z",
-      "last_synced": "2026-12-21T10:02:52.069705",
+      "last_pushed": "2026-12-22T03:37:40Z",
+      "last_updated": "2026-12-21T17:35:58Z",
+      "last_synced": "2026-12-22T09:49:57.353880",
       "operation": "cloned",
       "renamed": false
     },
@@ -347,9 +347,9 @@
     "EmbraceAGI/awesome-chatgpt-zh": {
       "name": "awesome-chatgpt-zh",
       "codeberg_name": "awesome-chatgpt-zh",
-      "last_pushed": "2026-12-21T01:26:42Z",
-      "last_updated": "2026-12-21T06:02:01Z",
-      "last_synced": "2026-12-21T10:02:57.921355",
+      "last_pushed": "2026-12-22T01:23:11Z",
+      "last_updated": "2026-12-22T08:59:40Z",
+      "last_synced": "2026-12-22T09:50:04.982252",
       "operation": "cloned",
       "renamed": false
     },
@@ -652,9 +652,9 @@
     "ChrisTitusTech/winutil": {
       "name": "winutil",
       "codeberg_name": "ChrisTitusTech-winutil",
-      "last_pushed": "2026-12-21T08:42:35Z",
-      "last_updated": "2026-12-21T09:50:29Z",
-      "last_synced": "2026-12-21T10:01:15.789318",
+      "last_pushed": "2026-12-21T19:19:58Z",
+      "last_updated": "2026-12-22T09:36:57Z",
+      "last_synced": "2026-12-22T09:47:48.358438",
       "operation": "cloned",
       "renamed": true
     },
