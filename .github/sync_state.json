@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-22T09:50:46.651254",
+    "last_updated": "2026-12-23T09:29:14.644875",
     "total_repos": 86,
     "renamed_repos": 0
   },
@@ -71,9 +71,9 @@
     "fffaraz/awesome-cpp": {
       "name": "awesome-cpp",
       "codeberg_name": "fffaraz-awesome-cpp",
-      "last_pushed": "2026-12-22T03:39:24Z",
-      "last_updated": "2026-12-22T09:15:56Z",
-      "last_synced": "2026-12-22T09:50:45.650668",
+      "last_pushed": "2026-12-23T05:38:56Z",
+      "last_updated": "2026-12-23T07:27:29Z",
+      "last_synced": "2026-12-23T09:29:13.644231",
       "operation": "cloned",
       "renamed": true
     },
@@ -125,9 +125,9 @@
     "Vonng/ddia": {
       "name": "ddia",
       "codeberg_name": "ddia",
-      "last_pushed": "2026-12-22T00:25:29Z",
-      "last_updated": "2026-12-22T08:55:36Z",
-      "last_synced": "2026-12-22T09:50:33.866604",
+      "last_pushed": "2026-12-23T00:24:21Z",
+      "last_updated": "2026-12-23T09:15:36Z",
+      "last_synced": "2026-12-23T09:28:59.081678",
       "operation": "cloned",
       "renamed": false
     },
@@ -152,9 +152,9 @@
     "digitalgust/miniJVM": {
       "name": "miniJVM",
       "codeberg_name": "miniJVM",
-      "last_pushed": "2026-12-21T14:34:38Z",
+      "last_pushed": "2026-12-22T11:29:34Z",
       "last_updated": "2026-12-22T03:03:18Z",
-      "last_synced": "2026-12-22T09:50:41.145773",
+      "last_synced": "2026-12-23T09:29:07.761804",
       "operation": "cloned",
       "renamed": false
     },
@@ -188,18 +188,18 @@
     "hound-search/hound": {
       "name": "hound",
       "codeberg_name": "hound-search-hound",
-      "last_pushed": "2026-12-22T02:05:34Z",
-      "last_updated": "2026-12-22T05:57:42Z",
-      "last_synced": "2026-12-22T09:49:31.716745",
+      "last_pushed": "2026-12-22T12:49:06Z",
+      "last_updated": "2026-12-23T08:40:11Z",
+      "last_synced": "2026-12-23T09:28:03.095868",
       "operation": "cloned",
       "renamed": true
     },
     "zudochkin/awesome-newsletters": {
       "name": "awesome-newsletters",
       "codeberg_name": "awesome-newsletters",
-      "last_pushed": "2026-12-17T18:42:47Z",
-      "last_updated": "2026-12-18T04:52:25Z",
-      "last_synced": "2026-12-18T09:07:28.567288",
+      "last_pushed": "2026-12-23T05:25:18Z",
+      "last_updated": "2026-12-22T22:29:01Z",
+      "last_synced": "2026-12-23T09:28:50.866093",
       "operation": "cloned",
       "renamed": false
     },
@@ -347,9 +347,9 @@
     "EmbraceAGI/awesome-chatgpt-zh": {
       "name": "awesome-chatgpt-zh",
       "codeberg_name": "awesome-chatgpt-zh",
-      "last_pushed": "2026-12-22T01:23:11Z",
-      "last_updated": "2026-12-22T08:59:40Z",
-      "last_synced": "2026-12-22T09:50:04.982252",
+      "last_pushed": "2026-12-23T01:21:48Z",
+      "last_updated": "2026-12-23T08:56:21Z",
+      "last_synced": "2026-12-23T09:28:44.118451",
       "operation": "cloned",
       "renamed": false
     },
@@ -652,9 +652,9 @@
     "ChrisTitusTech/winutil": {
       "name": "winutil",
       "codeberg_name": "ChrisTitusTech-winutil",
-      "last_pushed": "2026-12-21T19:19:58Z",
-      "last_updated": "2026-12-22T09:36:57Z",
-      "last_synced": "2026-12-22T09:47:48.358438",
+      "last_pushed": "2026-12-23T05:04:00Z",
+      "last_updated": "2026-12-23T09:13:37Z",
+      "last_synced": "2026-12-23T09:27:55.750543",
       "operation": "cloned",
       "renamed": true
     },
@@ -688,9 +688,9 @@
     "winpax/miniature": {
       "name": "miniature",
       "codeberg_name": "winpax-miniature",
-      "last_pushed": "2026-12-19T22:47:14Z",
+      "last_pushed": "2026-12-23T06:00:16Z",
       "last_updated": "2026-12-02T13:01:42Z",
-      "last_synced": "2026-12-20T08:57:53.189814",
+      "last_synced": "2026-12-23T09:27:32.940162",
       "operation": "cloned",
       "renamed": true
     },
