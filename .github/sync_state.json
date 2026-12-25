@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-24T09:46:15.739810",
+    "last_updated": "2026-12-25T09:49:35.299204",
     "total_repos": 86,
     "renamed_repos": 0
   },
@@ -44,9 +44,9 @@
     "trzsz/trzsz-ssh": {
       "name": "trzsz-ssh",
       "codeberg_name": "trzsz-ssh",
-      "last_pushed": "2026-12-18T16:19:57Z",
-      "last_updated": "2026-12-18T15:11:53Z",
-      "last_synced": "2026-12-19T08:54:05.258629",
+      "last_pushed": "2026-12-25T03:29:04Z",
+      "last_updated": "2026-12-24T13:59:29Z",
+      "last_synced": "2026-12-25T09:48:23.523422",
       "operation": "cloned",
       "renamed": false
     },
@@ -62,18 +62,18 @@
     "schollz/croc": {
       "name": "croc",
       "codeberg_name": "schollz-croc",
-      "last_pushed": "2026-12-23T18:05:05Z",
-      "last_updated": "2026-12-24T05:07:46Z",
-      "last_synced": "2026-12-24T09:44:56.901904",
+      "last_pushed": "2026-12-25T08:32:06Z",
+      "last_updated": "2026-12-25T09:16:58Z",
+      "last_synced": "2026-12-25T09:47:40.137840",
       "operation": "cloned",
       "renamed": true
     },
     "fffaraz/awesome-cpp": {
       "name": "awesome-cpp",
       "codeberg_name": "fffaraz-awesome-cpp",
-      "last_pushed": "2026-12-23T05:38:56Z",
-      "last_updated": "2026-12-23T07:27:29Z",
-      "last_synced": "2026-12-23T09:29:13.644231",
+      "last_pushed": "2026-12-25T06:34:14Z",
+      "last_updated": "2026-12-25T08:45:23Z",
+      "last_synced": "2026-12-25T09:49:34.297879",
       "operation": "cloned",
       "renamed": true
     },
@@ -125,9 +125,9 @@
     "Vonng/ddia": {
       "name": "ddia",
       "codeberg_name": "ddia",
-      "last_pushed": "2026-12-24T00:24:32Z",
-      "last_updated": "2026-12-24T09:12:38Z",
-      "last_synced": "2026-12-24T09:46:14.738334",
+      "last_pushed": "2026-12-25T00:24:53Z",
+      "last_updated": "2026-12-25T06:37:47Z",
+      "last_synced": "2026-12-25T09:49:11.209805",
       "operation": "cloned",
       "renamed": false
     },
@@ -152,9 +152,9 @@
     "digitalgust/miniJVM": {
       "name": "miniJVM",
       "codeberg_name": "miniJVM",
-      "last_pushed": "2026-12-22T11:29:34Z",
-      "last_updated": "2026-12-22T03:03:18Z",
-      "last_synced": "2026-12-23T09:29:07.761804",
+      "last_pushed": "2026-12-24T19:55:58Z",
+      "last_updated": "2026-12-23T20:13:24Z",
+      "last_synced": "2026-12-25T09:49:26.747378",
       "operation": "cloned",
       "renamed": false
     },
@@ -188,9 +188,9 @@
     "hound-search/hound": {
       "name": "hound",
       "codeberg_name": "hound-search-hound",
-      "last_pushed": "2026-12-22T12:49:06Z",
-      "last_updated": "2026-12-23T08:40:11Z",
-      "last_synced": "2026-12-23T09:28:03.095868",
+      "last_pushed": "2026-12-25T01:30:22Z",
+      "last_updated": "2026-12-25T02:30:24Z",
+      "last_synced": "2026-12-25T09:48:14.296734",
       "operation": "cloned",
       "renamed": true
     },
@@ -305,9 +305,9 @@
     "anyant/rssant": {
       "name": "rssant",
       "codeberg_name": "rssant",
-      "last_pushed": "2026-12-24T09:03:00Z",
+      "last_pushed": "2026-12-25T06:02:47Z",
       "last_updated": "2026-12-23T02:30:03Z",
-      "last_synced": "2026-12-24T09:45:59.179679",
+      "last_synced": "2026-12-25T09:48:50.397513",
       "operation": "cloned",
       "renamed": false
     },
@@ -347,9 +347,9 @@
     "EmbraceAGI/awesome-chatgpt-zh": {
       "name": "awesome-chatgpt-zh",
       "codeberg_name": "awesome-chatgpt-zh",
-      "last_pushed": "2026-12-24T01:22:14Z",
-      "last_updated": "2026-12-24T08:20:59Z",
-      "last_synced": "2026-12-24T09:46:05.987890",
+      "last_pushed": "2026-12-25T01:22:04Z",
+      "last_updated": "2026-12-25T08:36:24Z",
+      "last_synced": "2026-12-25T09:48:58.324320",
       "operation": "cloned",
       "renamed": false
     },
@@ -688,9 +688,9 @@
     "winpax/miniature": {
       "name": "miniature",
       "codeberg_name": "winpax-miniature",
-      "last_pushed": "2026-12-23T18:53:37Z",
+      "last_pushed": "2026-12-25T03:03:58Z",
       "last_updated": "2026-12-02T13:01:42Z",
-      "last_synced": "2026-12-24T09:44:25.117302",
+      "last_synced": "2026-12-25T09:47:09.075185",
       "operation": "cloned",
       "renamed": true
     },
@@ -724,9 +724,9 @@
     "fqscfqj/Y2A-Auto": {
       "name": "Y2A-Auto",
       "codeberg_name": "Y2A-Auto",
-      "last_pushed": "2026-12-24T06:45:42Z",
-      "last_updated": "2026-12-24T07:36:18Z",
-      "last_synced": "2026-12-24T09:44:19.528616",
+      "last_pushed": "2026-12-25T01:02:29Z",
+      "last_updated": "2026-12-25T06:58:56Z",
+      "last_synced": "2026-12-25T09:47:04.708641",
       "operation": "cloned",
       "renamed": false
     },
