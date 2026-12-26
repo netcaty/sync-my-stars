@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-25T09:49:35.299204",
+    "last_updated": "2026-12-26T09:22:30.254804",
     "total_repos": 86,
     "renamed_repos": 0
   },
@@ -44,9 +44,9 @@
     "trzsz/trzsz-ssh": {
       "name": "trzsz-ssh",
       "codeberg_name": "trzsz-ssh",
-      "last_pushed": "2026-12-25T03:29:04Z",
+      "last_pushed": "2026-12-26T07:15:21Z",
       "last_updated": "2026-12-24T13:59:29Z",
-      "last_synced": "2026-12-25T09:48:23.523422",
+      "last_synced": "2026-12-26T09:21:13.929048",
       "operation": "cloned",
       "renamed": false
     },
@@ -62,18 +62,18 @@
     "schollz/croc": {
       "name": "croc",
       "codeberg_name": "schollz-croc",
-      "last_pushed": "2026-12-25T08:32:06Z",
-      "last_updated": "2026-12-25T09:16:58Z",
-      "last_synced": "2026-12-25T09:47:40.137840",
+      "last_pushed": "2026-12-26T05:56:29Z",
+      "last_updated": "2026-12-26T08:46:18Z",
+      "last_synced": "2026-12-26T09:21:06.994363",
       "operation": "cloned",
       "renamed": true
     },
     "fffaraz/awesome-cpp": {
       "name": "awesome-cpp",
       "codeberg_name": "fffaraz-awesome-cpp",
-      "last_pushed": "2026-12-25T06:34:14Z",
-      "last_updated": "2026-12-25T08:45:23Z",
-      "last_synced": "2026-12-25T09:49:34.297879",
+      "last_pushed": "2026-12-26T08:14:55Z",
+      "last_updated": "2026-12-26T08:44:26Z",
+      "last_synced": "2026-12-26T09:22:29.253464",
       "operation": "cloned",
       "renamed": true
     },
@@ -125,9 +125,9 @@
     "Vonng/ddia": {
       "name": "ddia",
       "codeberg_name": "ddia",
-      "last_pushed": "2026-12-25T00:24:53Z",
-      "last_updated": "2026-12-25T06:37:47Z",
-      "last_synced": "2026-12-25T09:49:11.209805",
+      "last_pushed": "2026-12-26T00:25:05Z",
+      "last_updated": "2026-12-26T03:51:43Z",
+      "last_synced": "2026-12-26T09:22:10.744662",
       "operation": "cloned",
       "renamed": false
     },
@@ -152,9 +152,9 @@
     "digitalgust/miniJVM": {
       "name": "miniJVM",
       "codeberg_name": "miniJVM",
-      "last_pushed": "2026-12-24T19:55:58Z",
+      "last_pushed": "2026-12-25T15:20:22Z",
       "last_updated": "2026-12-23T20:13:24Z",
-      "last_synced": "2026-12-25T09:49:26.747378",
+      "last_synced": "2026-12-26T09:22:20.840611",
       "operation": "cloned",
       "renamed": false
     },
@@ -305,9 +305,9 @@
     "anyant/rssant": {
       "name": "rssant",
       "codeberg_name": "rssant",
-      "last_pushed": "2026-12-25T06:02:47Z",
+      "last_pushed": "2026-12-26T08:10:33Z",
       "last_updated": "2026-12-23T02:30:03Z",
-      "last_synced": "2026-12-25T09:48:50.397513",
+      "last_synced": "2026-12-26T09:21:46.034133",
       "operation": "cloned",
       "renamed": false
     },
@@ -347,9 +347,9 @@
     "EmbraceAGI/awesome-chatgpt-zh": {
       "name": "awesome-chatgpt-zh",
       "codeberg_name": "awesome-chatgpt-zh",
-      "last_pushed": "2026-12-25T01:22:04Z",
-      "last_updated": "2026-12-25T08:36:24Z",
-      "last_synced": "2026-12-25T09:48:58.324320",
+      "last_pushed": "2026-12-26T01:22:08Z",
+      "last_updated": "2026-12-26T08:47:00Z",
+      "last_synced": "2026-12-26T09:22:01.960499",
       "operation": "cloned",
       "renamed": false
     },
@@ -688,9 +688,9 @@
     "winpax/miniature": {
       "name": "miniature",
       "codeberg_name": "winpax-miniature",
-      "last_pushed": "2026-12-25T03:03:58Z",
+      "last_pushed": "2026-12-25T14:09:33Z",
       "last_updated": "2026-12-02T13:01:42Z",
-      "last_synced": "2026-12-25T09:47:09.075185",
+      "last_synced": "2026-12-26T09:20:43.103271",
       "operation": "cloned",
       "renamed": true
     },
