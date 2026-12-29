@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-28T10:43:42.135680",
+    "last_updated": "2026-12-29T10:23:34.526671",
     "total_repos": 86,
     "renamed_repos": 0
   },
@@ -26,9 +26,9 @@
     "garethgeorge/backrest": {
       "name": "backrest",
       "codeberg_name": "garethgeorge-backrest",
-      "last_pushed": "2026-12-28T02:20:18Z",
-      "last_updated": "2026-12-28T09:23:04Z",
-      "last_synced": "2026-12-28T10:42:33.162563",
+      "last_pushed": "2026-12-29T00:10:36Z",
+      "last_updated": "2026-12-29T05:49:27Z",
+      "last_synced": "2026-12-29T10:22:24.711825",
       "operation": "cloned",
       "renamed": true
     },
@@ -62,9 +62,9 @@
     "schollz/croc": {
       "name": "croc",
       "codeberg_name": "schollz-croc",
-      "last_pushed": "2026-12-28T10:23:52Z",
-      "last_updated": "2026-12-28T10:32:16Z",
-      "last_synced": "2026-12-28T10:42:18.707808",
+      "last_pushed": "2026-12-28T10:49:26Z",
+      "last_updated": "2026-12-29T06:02:01Z",
+      "last_synced": "2026-12-29T10:22:06.256801",
       "operation": "cloned",
       "renamed": true
     },
@@ -98,9 +98,9 @@
     "psviderski/uncloud": {
       "name": "uncloud",
       "codeberg_name": "uncloud",
-      "last_pushed": "2026-12-22T04:47:03Z",
-      "last_updated": "2026-12-22T01:09:10Z",
-      "last_synced": "2026-12-22T09:48:46.821328",
+      "last_pushed": "2026-12-29T06:12:46Z",
+      "last_updated": "2026-12-29T01:25:43Z",
+      "last_synced": "2026-12-29T10:22:13.865519",
       "operation": "cloned",
       "renamed": false
     },
@@ -125,9 +125,9 @@
     "Vonng/ddia": {
       "name": "ddia",
       "codeberg_name": "ddia",
-      "last_pushed": "2026-12-28T00:27:55Z",
-      "last_updated": "2026-12-28T06:25:48Z",
-      "last_synced": "2026-12-28T10:43:29.956223",
+      "last_pushed": "2026-12-29T00:29:39Z",
+      "last_updated": "2026-12-29T09:15:56Z",
+      "last_synced": "2026-12-29T10:23:23.685765",
       "operation": "cloned",
       "renamed": false
     },
@@ -152,9 +152,9 @@
     "digitalgust/miniJVM": {
       "name": "miniJVM",
       "codeberg_name": "miniJVM",
-      "last_pushed": "2026-12-28T08:59:57Z",
+      "last_pushed": "2026-12-28T16:23:48Z",
       "last_updated": "2026-12-28T09:16:15Z",
-      "last_synced": "2026-12-28T10:43:41.134103",
+      "last_synced": "2026-12-29T10:23:33.523729",
       "operation": "cloned",
       "renamed": false
     },
@@ -170,9 +170,9 @@
     "codecrafters-io/build-your-own-x": {
       "name": "build-your-own-x",
       "codeberg_name": "build-your-own-x",
-      "last_pushed": "2026-12-22T06:37:35Z",
-      "last_updated": "2026-12-22T09:25:00Z",
-      "last_synced": "2026-12-22T09:50:10.715699",
+      "last_pushed": "2026-12-29T09:34:01Z",
+      "last_updated": "2026-12-29T10:08:47Z",
+      "last_synced": "2026-12-29T10:23:15.341762",
       "operation": "cloned",
       "renamed": false
     },
@@ -305,9 +305,9 @@
     "anyant/rssant": {
       "name": "rssant",
       "codeberg_name": "rssant",
-      "last_pushed": "2026-12-27T16:44:29Z",
+      "last_pushed": "2026-12-29T03:36:17Z",
       "last_updated": "2026-12-27T04:20:28Z",
-      "last_synced": "2026-12-28T10:43:03.997988",
+      "last_synced": "2026-12-29T10:23:04.645075",
       "operation": "cloned",
       "renamed": false
     },
@@ -347,9 +347,9 @@
     "EmbraceAGI/awesome-chatgpt-zh": {
       "name": "awesome-chatgpt-zh",
       "codeberg_name": "awesome-chatgpt-zh",
-      "last_pushed": "2026-12-28T01:22:31Z",
-      "last_updated": "2026-12-28T05:16:14Z",
-      "last_synced": "2026-12-28T10:43:11.693296",
+      "last_pushed": "2026-12-29T01:32:17Z",
+      "last_updated": "2026-12-29T05:12:17Z",
+      "last_synced": "2026-12-29T10:23:10.703692",
       "operation": "cloned",
       "renamed": false
     },
